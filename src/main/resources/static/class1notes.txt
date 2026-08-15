@@ -1,0 +1,59 @@
+public class FirstClass {
+
+    public static void main(String[] args) {
+        System.out.println("My first class");
+    }
+}
+
+syntax:
+----------
+<access_modifier/specifier> <keyword> <class_name> {}
+public class Demo {}
+public class Hello {}
+protected class Demo1 {}
+protected class Demo2 {}
+private class Demo3 {}
+
+Access specifiers = public, protected, private
+keyword - class
+class_name - FirstClass
+
+Rule:
+Class name should be in Pascal Case
+Method/function/variable names should be in Camel case
+Filename should be same as class name else compile error
+A static function can not include a non-static variables or function without object
+
+springapplication
+
+Pascal case - SpringApplication, PaymentFactory
+camel case - springApplication ,getPaymentStrategy
+
+java architecture
+--------------------
+JDK - Java development kit, JRE - Java Runtime Environment
+
+C, C++ -> Object oriented programming.
+.object -> Windows OS, MAC OS (LINUX)
+.class
+
+Java - Object oriented programming -> Every class has object (java virtual machine)
+
+In object oriented programming we will invoke, functions, or variables using object
+
+what is a function ?
+
+Samllest unit of code
+
+<access_modifier/specifier> <keyword>(optional) <return_type> <function/method_name>(<data_type> arg1, <data_type> arg2,.....) {
+    // code
+}
+
+// Object creation and constructor
+
+Object creation: ClassName objectname(camelcase) = new <ClassName>();
+
+purpose of constructor - to initialize variable on load of an application/class
+
+Syntax for variable - <access_specifier (optional)>  <reserved_keyword (optional)> <data_type(mandatory)> <variable_name>
+default access specifier for class and variables = public
